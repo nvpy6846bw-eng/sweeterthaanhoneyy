@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Place Your Order | Sweeterthaanhoneyy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(135deg,#ffe5ef,#ffd6e7,#ffc3d9);
+
+min-height:100vh;
+
+color:#444;
+
+}
+
+header{
+
+background:white;
+
+padding:25px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+position:sticky;
+
+top:0;
+
+z-index:1000;
+
+}
+
+header h1{
+
+font-family:Pacifico;
+
+color:#ff4f9b;
+
+}
+
+header a{
+
+text-decoration:none;
+
+background:#ff4f9b;
+
+padding:12px 24px;
+
+border-radius:30px;
+
+color:white;
+
+font-weight:bold;
+
+}
+
+.container{
+
+width:90%;
+
+max-width:1200px;
+
+margin:40px auto;
+
+}
+
+.title{
+
+text-align:center;
+
+margin-bottom:40px;
+
+}
+
+.title h2{
+
+font-size:3rem;
+
+font-family:Pacifico;
+
+color:#ff4f9b;
+
+}
+
+.title p{
+
+margin-top:10px;
+
+font-size:18px;
+
+}
+
+.menu-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+margin-bottom:60px;
+
+}
+
+.card{
+
+background:white;
+
+padding:25px;
+
+border-radius:25px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card h3{
+
+color:#ff4f9b;
+
+margin-bottom:20px;
+
+}
+
+.item{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin:15px 0;
+
+}
+
+.item button{
+
+width:35px;
+
+height:35px;
+
+border:none;
+
+background:#ff4f9b;
+
+color:white;
+
+font-size:20px;
+
+border-radius:50%;
+
+cursor:pointer;
+
+}
+
+.item span{
+
+font-weight:bold;
+
+}
+
+.summary{
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+margin-top:40px;
+
+}
+
+.summary h2{
+
+color:#ff4f9b;
+
+margin-bottom:20px;
+
+}
+
+input,textarea,select{
+
+width:100%;
+
+padding:15px;
+
+margin-top:10px;
+
+margin-bottom:20px;
+
+border-radius:12px;
+
+border:2px solid #ffd4e5;
+
+font-size:16px;
+
+}
+
+.total{
+
+font-size:28px;
+
+font-weight:bold;
+
+color:#ff4f9b;
+
+margin-top:20px;
+
+}
+
+.checkout{
+
+margin-top:30px;
+
+width:100%;
+
+padding:18px;
+
+border:none;
+
+background:#ff4f9b;
+
+color:white;
+
+font-size:18px;
+
+border-radius:40px;
+
+cursor:pointer;
+
+}
+
+.checkout:hover{
+
+background:#ff2f87;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🍓 Sweeterthaanhoneyy</h1>
+
+<a href="index.html">← Back Home</a>
+
+</header>
+
+<div class="container">
+
+<div class="title">
+
+<h2>Place Your Order 💖</h2>
+
+<p>Select your favorites below.</p>
+
+</div>
+
+<div class="menu-grid">
+
+<div class="card">
+
+<h3>🥣 Acai Bowls</h3>
+
+<div class="item">
+<span>Classic Acai</span>
+<button onclick="addItem('Classic Acai',12)">+</button>
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>☕ Coffees</h3>
+
+<div class="item">
+<span>Iced Coffee</span>
+<button onclick="addItem('Iced Coffee',6)">+</button>
+</div>
+
+<div class="item">
+<span>Vanilla Latte</span>
+<button onclick="addItem('Vanilla Latte',7)">+</button>
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>🍵 Matchas</h3>
+
+<div class="item">
+<span>Classic Matcha</span>
+<button onclick="addItem('Classic Matcha',7)">+</button>
+</div>
+
+<div class="item">
+<span>Strawberry Matcha</span>
+<button onclick="addItem('Strawberry Matcha',8)">+</button>
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>🎂 Tin Cakes</h3>
+
+<div class="item">
+<span>Biscoff</span>
+<button onclick="addItem('Biscoff Tin Cake',18)">+</button>
+</div>
+
+<div class="item">
+<span>Strawberry Crunch</span>
+<button onclick="addItem('Strawberry Crunch Cake',18)">+</button>
+</div>
+
+<div class="item">
+<span>Tres Leches</span>
+<button onclick="addItem('Tres Leches Cake',18)">+</button>
+</div>
+
+<div class="item">
+<span>Pineapple Upside Down</span>
+<button onclick="addItem('Pineapple Cake',18)">+</button>
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>🧁 Cupcakes</h3>
+
+<div class="item">
+<span>Oreo</span>
+<button onclick="addItem('Oreo Cupcake',5)">+</button>
+</div>
+
+<div class="item">
+<span>Fruity Pebbles</span>
+<button onclick="addItem('Fruity Pebbles Cupcake',5)">+</button>
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>🍰 Cheesecake Cups</h3>
+
+<div class="item">
+<span>Biscoff</span>
+<button onclick="addItem('Biscoff Cheesecake Cup',8)">+</button>
+</div>
+
+<div class="item">
+<span>Oreo</span>
+<button onclick="addItem('Oreo Cheesecake Cup',8)">+</button>
+</div>
+
+</div>
+
+</div>
+
+<div class="summary">
+
+<h2>Your Order</h2>
+
+<div id="cartItems">
+
+<p>No items added yet.</p>
+
+</div>
+
+<div class="total">
+
+Total: $<span id="total">0</span>
+
+</div>
+
+<h2 style="margin-top:40px;">Customer Information</h2>
+
+<input type="text" id="name" placeholder="Full Name">
+
+<input type="tel" id="phone" placeholder="Phone Number">
+
+<input type="date" id="date">
+
+<input type="time" id="time">
+
+<textarea id="notes" rows="4" placeholder="Special requests..."></textarea>
+
+<h2>Payment Method</h2>
+
+<select id="payment">
+
+<option>Cash App</option>
+
+<option>Zelle</option>
+
+</select>
+
+<button class="checkout" onclick="submitOrder()">
+
+Complete Order 💕
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let cart = [];
+let total = 0;
+
+function addItem(name, price){
+
+    cart.push({name, price});
+    total += price;
+
+    updateCart();
+
+}
+
+function updateCart(){
+
+    const cartDiv = document.getElementById("cartItems");
+    cartDiv.innerHTML = "";
+
+    if(cart.length === 0){
+        cartDiv.innerHTML = "<p>No items added yet.</p>";
+        document.getElementById("total").innerText = "0";
+        return;
+    }
+
+    cart.forEach((item,index)=>{
+
+        const row = document.createElement("div");
+
+        row.style.display="flex";
+        row.style.justifyContent="space-between";
+        row.style.marginBottom="12px";
+
+        row.innerHTML=`
+        <span>${item.name}</span>
+        <span>$${item.price}
+        <button onclick="removeItem(${index})"
+        style="
+        margin-left:10px;
+        background:#ff4f9b;
+        color:white;
+        border:none;
+        border-radius:50%;
+        width:25px;
+        height:25px;
+        cursor:pointer;">×</button>
+        </span>
+        `;
+
+        cartDiv.appendChild(row);
+
+    });
+
+    document.getElementById("total").innerText = total.toFixed(2);
+
+}
+
+function removeItem(index){
+
+    total -= cart[index].price;
+
+    cart.splice(index,1);
+
+    updateCart();
+
+}
+
+function submitOrder(){
+
+    if(cart.length===0){
+
+        alert("Please add at least one item.");
+
+        return;
+
+    }
+
+    const name=document.getElementById("name").value;
+
+    const phone=document.getElementById("phone").value;
+
+    const date=document.getElementById("date").value;
+
+    const time=document.getElementById("time").value;
+
+    const notes=document.getElementById("notes").value;
+
+    const payment=document.getElementById("payment").value;
+
+    if(name==="" || phone===""){
+
+        alert("Please fill out your name and phone number.");
+
+        return;
+
+    }
+
+    let order="🍓 Sweeterthaanhoneyy Order 🍓%0A%0A";
+
+    order+="Name: "+name+"%0A";
+
+    order+="Phone: "+phone+"%0A";
+
+    order+="Pickup: "+date+" at "+time+"%0A";
+
+    order+="Payment: "+payment+"%0A%0A";
+
+    order+="Items:%0A";
+
+    cart.forEach(item=>{
+
+        order+="• "+item.name+" - $"+item.price+"%0A";
+
+    });
+
+    order+="%0ATotal: $"+total.toFixed(2)+"%0A";
+
+    order+="%0ANotes: "+notes;
+
+    alert(
+`Thank you for your order!
+
+Total Due: $${total.toFixed(2)}
+
+Please send payment using ${payment}.
+
+After payment, tap OK to send your order through Instagram.
+
+(Replace the payment username below with your own Cash App and Zelle information.)`
+);
+
+    window.open("https://www.instagram.com/direct/new/","_blank");
+
+}
+
+function heart(){
+
+const h=document.createElement("div");
+
+h.innerHTML="💖";
+
+h.style.position="fixed";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.bottom="-30px";
+
+h.style.fontSize=(15+Math.random()*20)+"px";
+
+h.style.pointerEvents="none";
+
+h.style.zIndex="9999";
+
+h.style.transition="all 6s linear";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.style.transform="translateY(-120vh) rotate(360deg)";
+
+h.style.opacity="0";
+
+},100);
+
+setTimeout(()=>{
+
+h.remove();
+
+},6500);
+
+}
+
+setInterval(heart,500);
+
+</script>
+
+
+</body>
+</html>
+  
